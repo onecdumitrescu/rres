@@ -89,3 +89,5 @@ ipch/
 *.db
 *.opendb
 packages/
+
+.idea
